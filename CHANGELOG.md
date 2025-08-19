@@ -1,3 +1,11 @@
+## 5.0.0
+
+- Upgrade to Bootstrap v5.3.7
+
+- sdk: '>=3.6.0 <4.0.0'
+
+- lints: ^5.1.1
+
 ## 4.6.0
 
 - Upgrade SDK to support null safety and Dart 3.
